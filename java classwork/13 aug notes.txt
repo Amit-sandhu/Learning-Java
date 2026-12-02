@@ -1,9 +1,0 @@
-in exeption handling the functions handle exeption according to a stackframe
-the last called function is a at the top of the stackframe and the main function
-is at the bottom. first the first function in the stackframe tries to handle the exeption
-if it fails it transfers the handling to the next bottom function in the stackframe and so on.
-
-Now either the exeption gets handled or it transfers to main ifit fails too the control goes
-to JVM itself. 
-
-finally block will work without a catch block and also if try has a return statement.
